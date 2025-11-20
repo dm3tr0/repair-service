@@ -1,0 +1,31 @@
+body {
+  background-color: #f8f9fa;
+}
+.navbar {
+  background: linear-gradient(90deg, #004BA8, #004ca8bd);
+}
+.card {
+  border: none;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+.order-card {
+  transition: transform 0.2s;
+}
+.order-card:hover {
+  transform: translateY(-5px);
+}
+.status-badge {
+  font-size: 0.8em;
+}
+.btn-primary {
+  background: linear-gradient(90deg, #28a745, #20c997);
+  border: none;
+}
+.btn-success {
+  background: linear-gradient(90deg, #ffc107, #fd7e14);
+  border: none;
+}
+.section-header {
+  color: #495057;
+  margin-bottom: 20px;
+}
